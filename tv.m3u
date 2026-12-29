@@ -1530,7 +1530,7 @@ https://kcetdt.lls.pbs.org/kcetdt-hls_1080p.m3u8
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/PBS_logo_2019.svg/1200px-PBS_logo_2019.svg.png" group-title="Local Public Broadcast",KLCS-TV PBS 58 (Los Angeles CA)
 http://platinumxmedia.xyz:80/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/172473
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/PBS_logo_2019.svg/1200px-PBS_logo_2019.svg.png" group-title="Local Public Broadcast",KOCE-TV "SoCal" PBS 50 (Huntington Beach/Los Angeles CA)
-http://platinumxmedia.xyz:80/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/14111
+http://platinumxmedia.xyz/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/14189
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/PBS_logo_2019.svg/1200px-PBS_logo_2019.svg.png" group-title="Local Public Broadcast",WNET-TV PBS 13 (New York NY)
 http://platinumxmedia.xyz:80/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/14203
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/PBS_logo_2019.svg/1200px-PBS_logo_2019.svg.png" group-title="Local Public Broadcast",WLIW-TV PBS 21 (New York NY)
@@ -3820,7 +3820,7 @@ http://platinumxmedia.xyz/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",MLB Network (Alt)
 https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/123356.ts
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",MLB Channel
-https://b.tubi1.apollo.adrise.io/live/mlb-htpcq5/1280x720.m3u8?now_pos=0&ap.playback_start_ts=1797884298&ap.ss=67b91f06330d5f1f1466544023a88b2d&content_id=613765&language=en&user_id=78052542&playback_start_ts=1797884297&app_id=tubitv&app_mode=DEFAULT_MODE&gdpr=0&tb.sid=587b7ea2-906d-48e6-b6a1-704e69b2435b&platform=WEB&pub_id=48adc00351a349678d624ddb788c11ce&ap.sid=714ba909-9957-4d92-baa3-cd9c2e82314e&ap.pt=2&content_type=mp4&vpaid_enabled=false&ap.route=m9efFoc1g_Vtlay-_HNN37U7TWY&device_id=6da11172-e9f8-4caa-95bc-e10f8a2a7324
+https://jmp2.uk/stvp-US1400001WV
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",MLB Inning
 http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/50442
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",MLB Strike Zone
@@ -6560,7 +6560,7 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/galaeast/galaeast.isml/hls/
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",NBC Universo
 https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/88.ts
 #EXTINF:0 tvg-logo="https://logosandtypes.com/wp-content/uploads/2020/08/Telemundo.png" group-title="Latino (Spanish)",Telemundo Internacional
-https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/44.ts
+http://travelbitsy.com:8080/live/BluesTV/3826498142/50920
 #EXTINF:0 tvg-logo="https://logosandtypes.com/wp-content/uploads/2020/08/Telemundo.png" group-title="Latino (Spanish)",Telemundo Al Día
 https://d1rqgw5gocwo9i.cloudfront.net/10009/99991747/hls/master.m3u8?ads.xumo_channelId=99991747
 #EXTINF:0 tvg-logo="https://logosandtypes.com/wp-content/uploads/2020/08/Telemundo.png" group-title="Latino (Spanish)",Telemundo Acción
@@ -6750,7 +6750,7 @@ http://181.119.108.43:9001/play/a0ct/index.m3u8?hls
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",Discovery Kids en Español
 https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8?420GKUSH_R4IN&DON'TSTEAL_OR_RESELL_YOUWILLBEBLOCKED
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",Discovery en Español (Latin America)
-http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/45458
+http://platinumxmedia.xyz/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/61031
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",Discovery en Español (México)
 http://181.119.108.43:9001/play/a0p7/index.m3u8?hls
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",Discovery Turbo en Español
@@ -7551,7 +7551,7 @@ http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/44280
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Canadian Channels",MSNBC (Canada)
 http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/21217
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Canadian Channels",BNN Bloomberg (Canada)
-http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/29436
+http://platinumxmedia.xyz/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1287
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Canadian Channels",BBC World News (Canada)
 http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/29438
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Canadian Channels",The Weather Network (Canada)
@@ -7565,7 +7565,7 @@ http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/25264
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Canadian Channels",YTV (West) (Canada)
 http://user.scalecdn.co:8080/09145054/65339468/647755
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Canadian Channels",YTV (East) (Canada)
-http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/44194
+http://platinumxmedia.xyz/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/111613
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Canadian Channels",TVO Kids (Canada)
 http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/29297
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Canadian Channels",Disney Channel (Canada)
