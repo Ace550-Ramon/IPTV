@@ -1,20 +1,20 @@
 #EXTM3U
 #EXTINF:0 tvg-id="cbskcbs.us" tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KCBS-TV CBS 2 (Los Angeles CA)
-http://restream-live.realiptv.to:8080/48516196/81347075/2637
+https://restream-live.realiptv.to/48516196/81347075/2637
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2019/07/NBC-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KNBC-TV NBC 4 (Los Angeles CA)
-http://restream-live.realiptv.to:8080/48516196/81347075/2453
+https://restream-live.realiptv.to/48516196/81347075/2453
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_CW_%282006%E2%80%932024%29.svg/1920px-The_CW_%282006%E2%80%932024%29.svg.png" group-title="Local Channels (Not 24/7)",KTLA-TV CW 5 (Los Angeles CA)
 http://kstv.us:8080/stephanierb/5494609031/49270
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/ABC-logo-500x281.png" group-title="Local Channels (Not 24/7)",KABC-TV ABC 7 (Los Angeles CA)
-http://restream-live.realiptv.to:8080/48516196/81347075/2684
+https://restream-live.realiptv.to/48516196/81347075/2684
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/KCAL-TV_Logo..png/250px-KCAL-TV_Logo..png" group-title="Local Channels (Not 24/7)",KCAL-TV CBS/Ind. 9 (Los Angeles CA)
 http://kstv.us:8080/stephanierb/5494609031/49268
 #EXTINF:0 tvg-logo="https://wp-cdn.milocloud.com/cap-equity-wp/wp-content/uploads/2020/04/08180526/ox-logo-fox-tv-logo-png.png" group-title="Local Channels (Not 24/7)",KTTV-TV FOX 11 (Los Angeles CA)
-http://restream-live.realiptv.to:8080/48516196/81347075/2550
+https://restream-live.realiptv.to/48516196/81347075/2550
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/1280px-MyNetworkTV_2D_Logo.svg.png" group-title="Local Channels (Not 24/7)",KCOP-TV MyNetworkTV 13 (FOX 11+) (Los Angeles CA)
-http://restream-live.realiptv.to:8080/48516196/81347075/597156
+https://restream-live.realiptv.to/48516196/81347075/597156
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",WCBS-TV CBS 2 (New York NY)
-http://restream-live.realiptv.to:8080/48516196/81347075/2631
+https://restream-live.realiptv.to/48516196/81347075/2631
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2019/07/NBC-Logo-500x281.png" group-title="Local Channels (Not 24/7)",WNBC-TV NBC 4 (New York NY)
 http://kstv.us:8080/stephanierb/5494609031/49424
 #EXTINF:0 tvg-logo="https://wp-cdn.milocloud.com/cap-equity-wp/wp-content/uploads/2020/04/08180526/ox-logo-fox-tv-logo-png.png" group-title="Local Channels (Not 24/7)",WNYW-TV FOX 5 (New York NY)
@@ -78,11 +78,11 @@ http://kstv.us:8080/stephanierb/5494609031/49466
 #EXTINF:0 tvg-logo="https://www.newscaststudio.com/wp-content/uploads/2023/08/philly-57-logo-768x434.jpg" group-title="Local Channels (Not 24/7)",WPSG-TV Ind. Philly 57 (Philadelphia PA)
 http://kstv.us:8080/stephanierb/5494609031/49468
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1f/WFMZ.png" group-title="Local Channels (Not 24/7)",WFMZ-TV Ind. 69 (Philadelphia PA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/100709
+https://restream-live.realiptv.to/48516196/81347075/1150543
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",WBZ-TV CBS 4 (Boston MA)
-http://kstv.us:8080/stephanierb/5494609031/49354
+https://restream-live.realiptv.to/48516196/81347075/2650
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/ABC-logo-500x281.png" group-title="Local Channels (Not 24/7)",WCVB-TV ABC 5 (Boston MA)
-http://kstv.us:8080/stephanierb/5494609031/49353
+https://restream-live.realiptv.to/48516196/81347075/2697
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b5/WHDH_7_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" group-title="Local Channels (Not 24/7)",WHDH-TV Ind. 7 (Boston MA)
 https://p.maffiliates.net:2096/n24/SUZsBNHv12/100071
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2019/07/NBC-Logo-500x281.png" group-title="Local Channels (Not 24/7)",WBTS-LD NBC 10 (Boston MA)
@@ -126,17 +126,17 @@ https://p.maffiliates.net:2096/n24/SUZsBNHv12/81884
 #EXTINF:0 tvg-logo="https://wp-cdn.milocloud.com/cap-equity-wp/wp-content/uploads/2020/04/08180526/ox-logo-fox-tv-logo-png.png" group-title="Local Channels (Not 24/7)",WTIC-CD TV FOX 61 (Hartford CT)
 https://p.maffiliates.net:2096/n24/SUZsBNHv12/29884
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",WFOR-TV CBS 4 (Miami FL)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29766
+https://restream-live.realiptv.to/48516196/81347075/3619
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2019/07/NBC-Logo-500x281.png" group-title="Local Channels (Not 24/7)",WTVJ-TV NBC 6 (Miami FL)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/30003
+https://restream-live.realiptv.to/48516196/81347075/3668
 #EXTINF:0 tvg-logo="https://wp-cdn.milocloud.com/cap-equity-wp/wp-content/uploads/2020/04/08180526/ox-logo-fox-tv-logo-png.png" group-title="Local Channels (Not 24/7)",WSVN-TV FOX/ABC 7 (Miami FL)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29889
+https://restream-live.realiptv.to/48516196/81347075/3641
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/ABC-logo-500x281.png" group-title="Local Channels (Not 24/7)",WSVN-DT/WPLG-TV ABC 7.2/18.1 (Miami FL)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29680
+https://restream-live.realiptv.to/48516196/81347075/3605
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/1280px-MyNetworkTV_2D_Logo.svg.png" group-title="Local Channels (Not 24/7)",WBFS-TV CW/MyNetworkTV 33 (Miami FL)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/79551
+https://restream-live.realiptv.to/48516196/81347075/38327
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_CW_%282006%E2%80%932024%29.svg/1920px-The_CW_%282006%E2%80%932024%29.svg.png" group-title="Local Channels (Not 24/7)",WSFL-TV CW/Ind. 39 (Miami FL)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/102767
+https://restream-live.realiptv.to/48516196/81347075/433867
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2019/07/NBC-Logo-500x281.png" group-title="Local Channels (Not 24/7)",WFLA-TV NBC 8 (Tampa Bay FL)
 https://p.maffiliates.net:2096/n24/SUZsBNHv12/30006
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",WTSP-DT CBS 10 (Tampa Bay FL)
@@ -334,15 +334,15 @@ https://p.maffiliates.net:2096/n24/SUZsBNHv12/95389
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/1280px-MyNetworkTV_2D_Logo.svg.png" group-title="Local Channels (Not 24/7)",KVCW-TV MyNetworkTV 33.2 (Las Vegas NV)
 https://p.maffiliates.net:2096/n24/SUZsBNHv12/95387
 #EXTINF:0 tvg-logo="https://wp-cdn.milocloud.com/cap-equity-wp/wp-content/uploads/2020/04/08180526/ox-logo-fox-tv-logo-png.png" group-title="Local Channels (Not 24/7)",KSWB-TV FOX 5/69 (San Diego CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29879
+https://restream-live.realiptv.to/48516196/81347075/2534
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2019/07/NBC-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KNSD-TV NBC 7/39 (San Diego CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29992
+https://restream-live.realiptv.to/48516196/81347075/2439
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KFMB-TV CBS 8 (CBS 8+) (San Diego CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29756
+https://restream-live.realiptv.to/48516196/81347075/2623
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_CW_%282006%E2%80%932024%29.svg/1920px-The_CW_%282006%E2%80%932024%29.svg.png" group-title="Local Channels (Not 24/7)",KUSI-TV CW/Ind. 9/51 (San Diego CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/92105
+https://restream-live.realiptv.to/48516196/81347075/710371
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/ABC-logo-500x281.png" group-title="Local Channels (Not 24/7)",KGTV-TV ABC 10 (San Diego CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29672
+https://restream-live.realiptv.to/48516196/81347075/2670
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KPSP-CD CBS 2/38 (Palm Springs CA)
 http://gjntpkk.leadcool.xyz:80/2731921600/1135460737/182823
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/ABC-logo-500x281.png" group-title="Local Channels (Not 24/7)",KESQ-TV ABC 3 (Palm Springs CA)
@@ -498,19 +498,19 @@ https://p.maffiliates.net:2096/n24/SUZsBNHv12/29843
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_CW_%282006%E2%80%932024%29.svg/1920px-The_CW_%282006%E2%80%932024%29.svg.png" group-title="Local Channels (Not 24/7)",WFLI-TV CW 53 (Chattanooga TN)
 https://p.maffiliates.net:2096/n24/SUZsBNHv12/95470
 #EXTINF:0 tvg-logo="https://wp-cdn.milocloud.com/cap-equity-wp/wp-content/uploads/2020/04/08180526/ox-logo-fox-tv-logo-png.png" group-title="Local Channels (Not 24/7)",KTVU-TV FOX 2 (San Francisco CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/81882
+https://restream-live.realiptv.to/48516196/81347075/2533
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_CW_%282006%E2%80%932024%29.svg/1920px-The_CW_%282006%E2%80%932024%29.svg.png" group-title="Local Channels (Not 24/7)",KRON-TV CW 4 (San Francisco CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/95731
+https://restream-live.realiptv.to/48516196/81347075/597171
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KPIX-TV CBS 5 (San Francisco CA)
 https://cbsplaylistserver.aws.syncbak.com/mpl/20160401/17871822/5743360/media.m3u8?request_token=nxe0YHktA0-dsI_EZW1Rb07DOVeAH_bnYdoNMQYbgQwdjGXaZPmTdTCFlIaanCX1J28ddzElV6JTo6Ygy7J4fal745vzxQKY9_UNKRAEnAHvVtZCRMnrDFhAPyghrOjlRSAgQNggh8xU8TdISJakRbm3wGV9UZ8NaBaxdiOIzrCcuV9lnAXBUIEMHrOqARR8&CMCD=mtp%3D170100%2Cot%3Dm%2Csf%3Dh%2Csid%3D%220ab3dada-d7cb-4c98-a87c-961d916864a4%22
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/ABC-logo-500x281.png" group-title="Local Channels (Not 24/7)",KGO-TV ABC 7 (San Francisco CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29673
+https://restream-live.realiptv.to/48516196/81347075/2669
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2019/07/NBC-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KNTV-TV NBC 10 (San Francisco CA)
 https://p.maffiliates.net:2096/n24/SUZsBNHv12/81883
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/1280px-MyNetworkTV_2D_Logo.svg.png" group-title="Local Channels (Not 24/7)",KICU-TV MyNetworkTV 36 (FOX 2+) (San Francisco CA)
 https://p.maffiliates.net:2096/n24/SUZsBNHv12/95116
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/KPIX%2B_44_Cable_12_2023.svg/2560px-KPIX%2B_44_Cable_12_2023.svg.png" group-title="Local Channels (Not 24/7)",KPYX-TV/KBCW-TV CBS/Ind. 44 (KPIX+) (San Francisco CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/95686
+https://restream-live.realiptv.to/48516196/81347075/34433
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2019/07/NBC-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KCRA-TV NBC 3 (Sacramento CA)
 https://p.maffiliates.net:2096/n24/SUZsBNHv12/29990
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/ABC-logo-500x281.png" group-title="Local Channels (Not 24/7)",KXTV-TV ABC 10 (Sacramento CA)
@@ -524,23 +524,23 @@ https://p.maffiliates.net:2096/n24/SUZsBNHv12/95106
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/KQCA_logo.svg/1280px-KQCA_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Local Channels (Not 24/7)",KQCA-TV CW/MyNetworkTV 58 (Sacramento CA)
 https://p.maffiliates.net:2096/n24/SUZsBNHv12/101356
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2019/07/NBC-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KSEE-TV NBC 24 (Fresno CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29987
+https://restream-live.realiptv.to/48516196/81347075/89432
 #EXTINF:0 tvg-logo="https://wp-cdn.milocloud.com/cap-equity-wp/wp-content/uploads/2020/04/08180526/ox-logo-fox-tv-logo-png.png" group-title="Local Channels (Not 24/7)",KMPH-TV FOX 26 (Fresno CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/77788
+https://restream-live.realiptv.to/48516196/81347075/434317
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/ABC-logo-500x281.png" group-title="Local Channels (Not 24/7)",KFSN-TV ABC 30 (Fresno CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/77078
+https://restream-live.realiptv.to/48516196/81347075/434317
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KGPE-TV CBS 47 (Fresno CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29753
+https://restream-live.realiptv.to/48516196/81347075/89431
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_CW_%282006%E2%80%932024%29.svg/1920px-The_CW_%282006%E2%80%932024%29.svg.png" group-title="Local Channels (Not 24/7)",KFRE-TV CW 59 (Fresno CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/95396
+https://restream-live.realiptv.to/48516196/81347075/629104
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2019/07/NBC-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KGET-TV NBC 17 (Bakersfield CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29984
+https://restream-live.realiptv.to/48516196/81347075/89427
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/ABC-logo-500x281.png" group-title="Local Channels (Not 24/7)",KERO-TV ABC 23 (Bakersfield CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/9571
+https://restream-live.realiptv.to/48516196/81347075/512981
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KBAK-TV CBS 29 (Bakersfield CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29752
+https://restream-live.realiptv.to/48516196/81347075/89426
 #EXTINF:0 tvg-logo="https://wp-cdn.milocloud.com/cap-equity-wp/wp-content/uploads/2020/04/08180526/ox-logo-fox-tv-logo-png.png" group-title="Local Channels (Not 24/7)",KBFX-CD FOX 58 (Bakersfield CA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/9570
+https://restream-live.realiptv.to/48516196/81347075/512982
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/ABC-logo-500x281.png" group-title="Local Channels (Not 24/7)",KEYT-TV ABC 3.1 (Santa Barbara CA)
 https://p.maffiliates.net:2096/n24/SUZsBNHv12/94528
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KEYT-DT CBS 3.2 (Santa Barbara CA)
@@ -862,19 +862,19 @@ https://p.maffiliates.net:2096/n24/SUZsBNHv12/99154
 #EXTINF:0 tvg-logo="https://wp-cdn.milocloud.com/cap-equity-wp/wp-content/uploads/2020/04/08180526/ox-logo-fox-tv-logo-png.png" group-title="Local Channels (Not 24/7)",KAYU-TV FOX 28 (Spokane WA)
 https://p.maffiliates.net:2096/n24/SUZsBNHv12/1828
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/ABC-logo-500x281.png" group-title="Local Channels (Not 24/7)",KOMO-TV ABC 4 (Seattle WA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29741
+https://restream-live.realiptv.to/48516196/81347075/2668
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2019/07/NBC-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KING-TV NBC 5 (Seattle WA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/30151
+https://restream-live.realiptv.to/48516196/81347075/2437
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KIRO-TV CBS 7 (Seattle WA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29860
+https://restream-live.realiptv.to/48516196/81347075/2621
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/KSTW_Seattle11_2023.svg/2560px-KSTW_Seattle11_2023.svg.png" group-title="Local Channels (Not 24/7)",KSTW-TV Ind. 11 (Seattle WA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/81858
+https://restream-live.realiptv.to/48516196/81347075/34428
 #EXTINF:0 tvg-logo="https://wp-cdn.milocloud.com/cap-equity-wp/wp-content/uploads/2020/04/08180526/ox-logo-fox-tv-logo-png.png" group-title="Local Channels (Not 24/7)",KCPQ-TV FOX 13 (Seattle WA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29966
+https://restream-live.realiptv.to/48516196/81347075/89885
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/KONG_%28TV%29_Everett-Seattle_%282024%29.svg/1920px-KONG_%28TV%29_Everett-Seattle_%282024%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Local Channels (Not 24/7)",KONG-TV Ind. 16 (Seattle WA)
 https://p.maffiliates.net:2096/n24/SUZsBNHv12/102780
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/1280px-MyNetworkTV_2D_Logo.svg.png" group-title="Local Channels (Not 24/7)",KZJO-TV FOX 13+/MyNetworkTV 22 (Seattle WA)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/95355
+https://restream-live.realiptv.to/48516196/81347075/730458
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_CW_%282006%E2%80%932024%29.svg/1920px-The_CW_%282006%E2%80%932024%29.svg.png" group-title="Local Channels (Not 24/7)",KUNS-TV CW 51 (Seattle WA)
 https://p.maffiliates.net:2096/n24/SUZsBNHv12/95363
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2019/07/NBC-Logo-500x281.png" group-title="Local Channels (Not 24/7)",WAVE-TV NBC 3 (Louisville KY)
@@ -936,15 +936,15 @@ https://p.maffiliates.net:2096/n24/SUZsBNHv12/100711
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KTVA-TV CBS 22 (Anchorage AK)
 http://user.scalecdn.co:8080/09145054/65339468/38318
 #EXTINF:0 tvg-logo="https://wp-cdn.milocloud.com/cap-equity-wp/wp-content/uploads/2020/04/08180526/ox-logo-fox-tv-logo-png.png" group-title="Local Channels (Not 24/7)",KHON-TV FOX 2.1 (Honolulu HI)
-http://user.scalecdn.co:8080/09145054/65339468/89531
+https://restream-live.realiptv.to/48516196/81347075/89531
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_CW_%282006%E2%80%932024%29.svg/1920px-The_CW_%282006%E2%80%932024%29.svg.png" group-title="Local Channels (Not 24/7)",KHON-DT CW 2.2 (Honolulu HI)
-http://user.scalecdn.co:8080/09145054/65339468/629649
+https://restream-live.realiptv.to/48516196/81347075/629649
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/ABC-logo-500x281.png" group-title="Local Channels (Not 24/7)",KITV-TV ABC 4 (Honolulu HI)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29687
+https://restream-live.realiptv.to/48516196/81347075/38312
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KGMB-TV CBS 5 (Honolulu HI)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/29775
+https://restream-live.realiptv.to/48516196/81347075/89530
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2019/07/NBC-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KHNL-TV NBC 13 (Honolulu HI)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/81875
+https://restream-live.realiptv.to/48516196/81347075/89532
 
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="24/7 Local News",KCBS-TV CBS 2 & KCAL-TV 9 24/7 News (Los Angeles CA)
 http://dai.google.com/linear/hls/event/K_2aA7OVRTacJJli1oSi8w/master.m3u8
@@ -2163,7 +2163,7 @@ https://catram-packager-018.nextologies.com/33cf929f7996f7b4/588f14d9ef4317f1/b4
 https://catram-packager-018.nextologies.com/0bbcf6d6a85c81ca/45a975efb871cd32/b4b88b6078603f45/45a975efb871cd322500/chunks.m3u8
 
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b3/SpectrumNoticiasLogo2025.jpg" group-title="Latino (Spanish)",Spectrum Noticias NY1
-http://restream-live.realiptv.to:8080/48516196/81347075/649407
+https://restream-live.realiptv.to/48516196/81347075/649407
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b3/SpectrumNoticiasLogo2025.jpg" group-title="Latino (Spanish)",Spectrum Noticias+
 https://dbrb49pjoymg4.cloudfront.net/10001/99951414/hls/playlist.m3u8?ads.xumo_channelId=99951414
 #EXTINF:0 tvg-logo="https://www.mediamoves.com/wp-content/uploads/2026/01/Noticias-Univision-to-N-Univision-logo-rebrand.png" group-title="Latino (Spanish)",N+ Univision 24/7
@@ -2197,17 +2197,17 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u
 #EXTINF:0 tvg-logo="https://www.vhv.rs/dpng/d/438-4383272_unimas-logo-png-transparent-png.png" group-title="Latino (Spanish)",KFTR-TV UniMás 46 (Los Angeles CA)
 https://streaming-live-fcdn.api.prd.univisionnow.com/kftr/kftr.isml/hls/kftr.m3u8
 #EXTINF:0 tvg-logo="https://logosandtypes.com/wp-content/uploads/2020/08/Telemundo.png" group-title="Latino (Spanish)",KVEA-TV Telemundo 52 (Corona/Los Angeles CA)
-http://restream-live.realiptv.to:8080/48516196/81347075/2394
+https://restream-live.realiptv.to/48516196/81347075/2394
 #EXTINF:0 tvg-logo="https://allvectorlogo.com/img/2016/07/univision-logo.png" group-title="Latino (Spanish)",WXTV-TV Univision 41 (New York NY)
 https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8
 #EXTINF:0 tvg-logo="https://logosandtypes.com/wp-content/uploads/2020/08/Telemundo.png" group-title="Latino (Spanish)",WNJU-TV Telemundo 47 (New York NY)
-https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/57.ts
+https://restream-live.realiptv.to/48516196/81347075/3875
 #EXTINF:0 tvg-logo="https://www.vhv.rs/dpng/d/438-4383272_unimas-logo-png-transparent-png.png" group-title="Latino (Spanish)",WFUT-TV/WFTY-DT UniMás 67 (New York NY)
 https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u8
 #EXTINF:0 tvg-logo="https://allvectorlogo.com/img/2016/07/univision-logo.png" group-title="Latino (Spanish)",WLTV-TV Univision 23 (Miami FL)
 https://streaming-live-fcdn.api.prd.univisionnow.com/wltv/wltv.isml/hls/wltv.m3u8
 #EXTINF:0 tvg-logo="https://logosandtypes.com/wp-content/uploads/2020/08/Telemundo.png" group-title="Latino (Spanish)",WSCV-TV Telemundo 51 (Miami FL)
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/71926
+https://restream-live.realiptv.to/48516196/81347075/2393
 #EXTINF:0 tvg-logo="https://www.vhv.rs/dpng/d/438-4383272_unimas-logo-png-transparent-png.png" group-title="Latino (Spanish)",WAMI-DT UniMás 69 (Miami FL)
 http://bedroombullyonline.com:5050/rvoisinet/DwDzzJydmG/410621
 #EXTINF:0 tvg-logo="https://logosandtypes.com/wp-content/uploads/2020/08/Telemundo.png" group-title="Latino (Spanish)",WSNS-TV Telemundo 44 (Chicago IL)
@@ -2700,9 +2700,9 @@ https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A
 https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8
 
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",Spectrum News NY1 (New York NY)
-http://restream-live.realiptv.to:8080/48516196/81347075/597114
+https://restream-live.realiptv.to/48516196/81347075/597114
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",Spectrum News 1 (New York NY)
-http://restream-live.realiptv.to:8080/48516196/81347075/649404
+https://restream-live.realiptv.to/48516196/81347075/649404
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",Spectrum News SoCal (Los Angeles CA)
 http://cors-proxy.cooks.fyi/http://hardcoremedia.xyz:80/BG992263/38692743/261261
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",Spectrum News+
@@ -2778,11 +2778,11 @@ https://n2ctsota.akamaized.net/hls/live/2113130/Live_1/index.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",News Nation
 http://kstv.us:8080/stephanierb/5494609031/23232
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",C-SPAN
-http://restream-live.realiptv.to:8080/48516196/81347075/92792
+https://restream-live.realiptv.to/48516196/81347075/92792
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",C-SPAN 2
-http://restream-live.realiptv.to:8080/48516196/81347075/92793
+https://restream-live.realiptv.to/48516196/81347075/92793
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",C-SPAN 3
-http://restream-live.realiptv.to:8080/48516196/81347075/607733
+https://restream-live.realiptv.to/48516196/81347075/607733
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",USA Today News
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",OAN News (One America News Network)
@@ -2979,11 +2979,11 @@ http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/44070
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/dc/AWE_Logo_%28platinum%29.jpg" group-title="Network Channels",AWE Encore
 https://a-cdn.herringnetwork.com/affiliate/awee/playlist.m3u8
 #EXTINF:0 tvg-logo="https://www.metv.com/images/metv_logo.png" group-title="Network Channels",MeTV (West)
-http://restream-live.realiptv.to:8080/48516196/81347075/597246
+https://restream-live.realiptv.to/48516196/81347075/597246
 #EXTINF:0 tvg-logo="https://www.metv.com/images/metv_logo.png" group-title="Network Channels",MeTV (East)
-http://restream-live.realiptv.to:8080/48516196/81347075/597268
+https://restream-live.realiptv.to/48516196/81347075/597268
 #EXTINF:0 tvg-logo="https://www.metv.com/images/MeTV_Plus_Color.png" group-title="Network Channels",MeTV+
-http://restream-live.realiptv.to:8080/48516196/81347075/607734
+https://restream-live.realiptv.to/48516196/81347075/607734
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Ion_logo.svg/2560px-Ion_logo.svg.png" group-title="Network Channels",ION
 https://wurlewscripps.global.transmit.live/hls/68962b3c9b574d4b1045a55a/v1/scripps_ion_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=1116
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Ion_Plus_2024.svg/2560px-Ion_Plus_2024.svg.png" group-title="Network Channels",ION Plus
@@ -3017,7 +3017,7 @@ http://kstv.us:8080/stephanierb/5494609031/23225
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Network Channels",Start TV
 http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/41302
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Network Channels",DABL
-http://restream-live.realiptv.to:8080/48516196/81347075/333484
+https://restream-live.realiptv.to/48516196/81347075/333484
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Network Channels",fetv (Family Entertainment Television)
 http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/59279
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Network Channels",Great. (Entertainment Television)
@@ -3740,7 +3740,7 @@ http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/44253
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",FOX Soccer Plus
 http://kstv.us:8080/stephanierb/5494609031/23315
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",CBS Sports Network
-http://31.43.191.125:8080/restream/restream/154891
+https://restream-live.realiptv.to/48516196/81347075/3621
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",CBS Sports HQ
 http://dai.google.com/linear/hls/event/9Lq0ERvoSR-z9AwvFS-xYA/master.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",CBS Sports Golazo Network
@@ -3794,11 +3794,11 @@ https://amg01258-raycom-amg01258c7-hp-us-11004.playouts.now.amagi.tv/playlist.m3
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",Marquee Sports Network
 http://kstv.us:8080/stephanierb/5494609031/47466
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",VSIN Sports
-http://restream-live.realiptv.to:8080/48516196/81347075/563914
+https://restream-live.realiptv.to/48516196/81347075/563914
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",Flo Sports Channel
 https://amg02278-amg02278c7-amgplt0604.playout.now3.amagi.tv/1080p-cc/index.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",NBA TV
-http://23.237.104.106:8080/USA_NBA/index.m3u8
+https://restream-live.realiptv.to/48516196/81347075/3667
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",The NBA Channel
 https://amg00556-amg00556c3-firetv-us-6060.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",Locked On NBA
@@ -3825,8 +3825,9 @@ https://jmp2.uk/stvp-US1400001WV
 http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/50442
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",MLB Strike Zone
 https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/123358.ts
+https://restream-live.realiptv.to/48516196/81347075/2480
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",NHL Network
-http://kstv.us:8080/stephanierb/5494609031/15941
+https://restream-live.realiptv.to/48516196/81347075/3672
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",NHL Channel
 https://nhl-firetv.amagi.tv/playlist.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",Monumental Sports Network
@@ -6557,8 +6558,10 @@ http://rfcm.streamguys1.com/smoothjazzpremium-mp3
 https://streaming-live-fcdn.api.prd.univisionnow.com/galawest/galawest.isml/hls/galawest.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",Galavisión (East)
 https://streaming-live-fcdn.api.prd.univisionnow.com/galaeast/galaeast.isml/hls/galaeast.m3u8
-#EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",NBC Universo
-https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/88.ts
+#EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",NBC Universo (West)
+https://restream-live.realiptv.to/48516196/81347075/3847
+#EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",NBC Universo (East)
+https://restream-live.realiptv.to/48516196/81347075/3696
 #EXTINF:0 tvg-logo="https://logosandtypes.com/wp-content/uploads/2020/08/Telemundo.png" group-title="Latino (Spanish)",Telemundo Internacional
 http://travelbitsy.com:8080/live/BluesTV/3826498142/50920
 #EXTINF:0 tvg-logo="https://logosandtypes.com/wp-content/uploads/2020/08/Telemundo.png" group-title="Latino (Spanish)",Telemundo Al Día
@@ -6976,11 +6979,11 @@ https://cdn-uw2-prodv2.amagi.tv/linear/amg00567-estrellamedia-cineestrella-lgus/
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",Cine en Español
 https://amg02724-somos-amg02724c1-klowdtv-us-2002.playouts.now.amagi.tv/playlist/amg02724-somosfast-cineenespanol-klowdtvus/playlist.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",Cine Méxicano (U.S.A.)
-http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/45453
+https://restream-live.realiptv.to/48516196/81347075/649410
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",Cine Méxicano (México)
 http://138.59.177.78:9999/play/a0h5/index.m3u8?hls
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",Cine Latino
-http://45.190.187.183:8080/play/a1d0/index.m3u8?hls
+https://restream-live.realiptv.to/48516196/81347075/648973
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",Cine Hispano
 http://181.78.8.199:8000/play/a09n/index.m3u8?hls
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",Cine Premium
@@ -7308,7 +7311,7 @@ http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/57302
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",FOX Sports Premium en Español
 http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/57301
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",ESPN Deportes
-http://168.228.194.242:48002/play/a0of/index.m3u8
+https://restream-live.realiptv.to/48516196/81347075/40648
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",ESPN en Español
 http://45.171.64.30:6060/play/a05k/index.m3u8?hls
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Latino (Spanish)",ESPN 2 en Español
@@ -7795,9 +7798,9 @@ http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/29268
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Canadian Channels",RDS 2 (Canada)
 http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/29363
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Canadian Channels",NBA TV (Canada)
-http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/29374
+https://restream-live.realiptv.to/48516196/81347075/3092
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Canadian Channels",NFL Network (Canada)
-http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/44235
+https://restream-live.realiptv.to/48516196/81347075/3067
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Canadian Channels",Sportsnet 4K (Canada)
 http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/61683
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Canadian Channels",Sportsnet 360 (Canada)
