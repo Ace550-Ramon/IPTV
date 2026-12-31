@@ -1,20 +1,20 @@
 #EXTM3U
 #EXTINF:0 tvg-id="cbskcbs.us" tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KCBS-TV CBS 2 (Los Angeles CA)
-http://kstv.us:8080/stephanierb/5494609031/49269
+http://restream-live.realiptv.to:8080/48516196/81347075/2637
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2019/07/NBC-Logo-500x281.png" group-title="Local Channels (Not 24/7)",KNBC-TV NBC 4 (Los Angeles CA)
-http://kstv.us:8080/stephanierb/5494609031/49272
+http://restream-live.realiptv.to:8080/48516196/81347075/2453
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_CW_%282006%E2%80%932024%29.svg/1920px-The_CW_%282006%E2%80%932024%29.svg.png" group-title="Local Channels (Not 24/7)",KTLA-TV CW 5 (Los Angeles CA)
 http://kstv.us:8080/stephanierb/5494609031/49270
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/ABC-logo-500x281.png" group-title="Local Channels (Not 24/7)",KABC-TV ABC 7 (Los Angeles CA)
-http://kstv.us:8080/stephanierb/5494609031/49267
+http://restream-live.realiptv.to:8080/48516196/81347075/2684
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/KCAL-TV_Logo..png/250px-KCAL-TV_Logo..png" group-title="Local Channels (Not 24/7)",KCAL-TV CBS/Ind. 9 (Los Angeles CA)
 http://kstv.us:8080/stephanierb/5494609031/49268
 #EXTINF:0 tvg-logo="https://wp-cdn.milocloud.com/cap-equity-wp/wp-content/uploads/2020/04/08180526/ox-logo-fox-tv-logo-png.png" group-title="Local Channels (Not 24/7)",KTTV-TV FOX 11 (Los Angeles CA)
-http://kstv.us:8080/stephanierb/5494609031/49282
+http://restream-live.realiptv.to:8080/48516196/81347075/2550.
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/1280px-MyNetworkTV_2D_Logo.svg.png" group-title="Local Channels (Not 24/7)",KCOP-TV MyNetworkTV 13 (FOX 11+) (Los Angeles CA)
-http://kstv.us:8080/stephanierb/5494609031/49271
+http://restream-live.realiptv.to:8080/48516196/81347075/597156
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2016/11/CBS-Logo-500x281.png" group-title="Local Channels (Not 24/7)",WCBS-TV CBS 2 (New York NY)
-http://kstv.us:8080/stephanierb/5494609031/49423
+http://restream-live.realiptv.to:8080/48516196/81347075/2631
 #EXTINF:0 tvg-logo="https://1000logos.net/wp-content/uploads/2019/07/NBC-Logo-500x281.png" group-title="Local Channels (Not 24/7)",WNBC-TV NBC 4 (New York NY)
 http://kstv.us:8080/stephanierb/5494609031/49424
 #EXTINF:0 tvg-logo="https://wp-cdn.milocloud.com/cap-equity-wp/wp-content/uploads/2020/04/08180526/ox-logo-fox-tv-logo-png.png" group-title="Local Channels (Not 24/7)",WNYW-TV FOX 5 (New York NY)
@@ -2163,7 +2163,7 @@ https://catram-packager-018.nextologies.com/33cf929f7996f7b4/588f14d9ef4317f1/b4
 https://catram-packager-018.nextologies.com/0bbcf6d6a85c81ca/45a975efb871cd32/b4b88b6078603f45/45a975efb871cd322500/chunks.m3u8
 
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b3/SpectrumNoticiasLogo2025.jpg" group-title="Latino (Spanish)",Spectrum Noticias NY1
-http://user.scalecdn.co:8080/09145054/65339468/649407
+http://restream-live.realiptv.to:8080/48516196/81347075/649407
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b3/SpectrumNoticiasLogo2025.jpg" group-title="Latino (Spanish)",Spectrum Noticias+
 https://dbrb49pjoymg4.cloudfront.net/10001/99951414/hls/playlist.m3u8?ads.xumo_channelId=99951414
 #EXTINF:0 tvg-logo="https://www.mediamoves.com/wp-content/uploads/2026/01/Noticias-Univision-to-N-Univision-logo-rebrand.png" group-title="Latino (Spanish)",N+ Univision 24/7
@@ -2197,7 +2197,7 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u
 #EXTINF:0 tvg-logo="https://www.vhv.rs/dpng/d/438-4383272_unimas-logo-png-transparent-png.png" group-title="Latino (Spanish)",KFTR-TV UniMás 46 (Los Angeles CA)
 https://streaming-live-fcdn.api.prd.univisionnow.com/kftr/kftr.isml/hls/kftr.m3u8
 #EXTINF:0 tvg-logo="https://logosandtypes.com/wp-content/uploads/2020/08/Telemundo.png" group-title="Latino (Spanish)",KVEA-TV Telemundo 52 (Corona/Los Angeles CA)
-https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/50.ts
+http://restream-live.realiptv.to:8080/48516196/81347075/2394
 #EXTINF:0 tvg-logo="https://allvectorlogo.com/img/2016/07/univision-logo.png" group-title="Latino (Spanish)",WXTV-TV Univision 41 (New York NY)
 https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8
 #EXTINF:0 tvg-logo="https://logosandtypes.com/wp-content/uploads/2020/08/Telemundo.png" group-title="Latino (Spanish)",WNJU-TV Telemundo 47 (New York NY)
@@ -2700,17 +2700,17 @@ https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A
 https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8
 
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",Spectrum News NY1 (New York NY)
-http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/54405
+http://restream-live.realiptv.to:8080/48516196/81347075/597114
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",Spectrum News 1 (New York NY)
-http://user.scalecdn.co:8080/09145054/65339468/649404
+http://restream-live.realiptv.to:8080/48516196/81347075/649404
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",Spectrum News SoCal (Los Angeles CA)
 http://cors-proxy.cooks.fyi/http://hardcoremedia.xyz:80/BG992263/38692743/261261
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",Spectrum News+
 https://dbrb49pjoymg4.cloudfront.net/10001/99951337/hls/playlist.m3u8?ads.xumo_channelId=99951337
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",ABC Localish
-https://apollo-eks.production-public.tubi.io/live/localish-hyBn7y.m3u8
+https://amg00497-amg00497c18-amgplt0023.playout.now3.amagi.tv/playlist/amg00497-amg00497c18-amgplt0023/playlist.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",ABC News
-https://aegis-cloudfront-1.tubi.video/d6cbb0de-68e4-4f3b-82f9-bf5d526e0bde/index.m3u8
+https://amg00497-lgus-amg00497c3-lg-us-2779.playouts.now.amagi.tv/playlist/amg00497-lgelectronicsusafast-abcnewslive-lgus/playlist.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",CBS News
 http://dai.google.com/ssai/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",LiveNOW from FOX
@@ -2778,11 +2778,11 @@ https://n2ctsota.akamaized.net/hls/live/2113130/Live_1/index.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",News Nation
 http://kstv.us:8080/stephanierb/5494609031/23232
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",C-SPAN
-http://kstv.us:8080/stephanierb/5494609031/48417
+http://restream-live.realiptv.to:8080/48516196/81347075/92792
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",C-SPAN 2
-https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/432.ts
+http://restream-live.realiptv.to:8080/48516196/81347075/92793
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",C-SPAN 3
-https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/433.ts
+http://restream-live.realiptv.to:8080/48516196/81347075/607733
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",USA Today News
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="News Channels",OAN News (One America News Network)
@@ -2979,11 +2979,11 @@ http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/44070
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/dc/AWE_Logo_%28platinum%29.jpg" group-title="Network Channels",AWE Encore
 https://a-cdn.herringnetwork.com/affiliate/awee/playlist.m3u8
 #EXTINF:0 tvg-logo="https://www.metv.com/images/metv_logo.png" group-title="Network Channels",MeTV (West)
-http://barnsidetv.ddns.net:80/play/xjDgw79g7Y3Cp7BY6EU9oSFvjeRDvDr5P57IFI_IYf0/ts
+http://restream-live.realiptv.to:8080/48516196/81347075/597246
 #EXTINF:0 tvg-logo="https://www.metv.com/images/metv_logo.png" group-title="Network Channels",MeTV (East)
-https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/395.ts
+http://restream-live.realiptv.to:8080/48516196/81347075/597268
 #EXTINF:0 tvg-logo="https://www.metv.com/images/MeTV_Plus_Color.png" group-title="Network Channels",MeTV+
-http://barnsidetv.ddns.net:80/play/xjDgw79g7Y3Cp7BY6EU9oXm2MwgsF9_j8krbA4khnZg/ts
+http://restream-live.realiptv.to:8080/48516196/81347075/607734
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Ion_logo.svg/2560px-Ion_logo.svg.png" group-title="Network Channels",ION
 https://wurlewscripps.global.transmit.live/hls/68962b3c9b574d4b1045a55a/v1/scripps_ion_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=1116
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Ion_Plus_2024.svg/2560px-Ion_Plus_2024.svg.png" group-title="Network Channels",ION Plus
@@ -3017,7 +3017,7 @@ http://kstv.us:8080/stephanierb/5494609031/23225
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Network Channels",Start TV
 http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/41302
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Network Channels",DABL
-http://31.43.191.125:8080/restream/restream/155045
+http://restream-live.realiptv.to:8080/48516196/81347075/333484
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Network Channels",fetv (Family Entertainment Television)
 http://etvhosts.site:55337/0WHezCJmF/rTy34cp4R6/59279
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Network Channels",Great. (Entertainment Television)
@@ -3794,7 +3794,7 @@ https://amg01258-raycom-amg01258c7-hp-us-11004.playouts.now.amagi.tv/playlist.m3
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",Marquee Sports Network
 http://kstv.us:8080/stephanierb/5494609031/47466
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",VSIN Sports
-https://p.maffiliates.net:2096/n24/SUZsBNHv12/68505
+http://restream-live.realiptv.to:8080/48516196/81347075/563914
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",Flo Sports Channel
 https://amg02278-amg02278c7-amgplt0604.playout.now3.amagi.tv/1080p-cc/index.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Sports",NBA TV
@@ -8318,6 +8318,12 @@ https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/national_geo/nat
 https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",i24 News (Hebrew)
 https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",Kabbalah (Hebrew)
+https://edge2.uk.kab.tv/rtplive/tv66-heb-medium.stream/playlist.m3u8
+#EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",Shelanu TV (Hebrew)
+https://1247634592.rsc.cdn77.org/1247634592/playlist.m3u8
+#EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",Kan Kids (Hebrew)
+https://n-121-4.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",MTA3 America (Arabic)
 https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta8_america/prod_mta8_america-origin-v1/index-dash.mpd
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",MTA3 Al-Arabia (Arabic)
@@ -8341,7 +8347,7 @@ https://us1.ottstream.live:17071/C294/index.m3u8?token=jUVIvRG1l$w8P2wX&
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",Horizon Armenian TV
 http://1.allnetcom.com/Horizon/Website/6030.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",AMGA TV (Armenian)
-https://streamer1.connectto.com/AMGA_WEB_1202/index.fmp4.m3u8
+https://streamer1.connectto.com/AMGA_WEB_1202/playlist.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",PATV (Pan Armenian TV)
 https://us1.ottstream.live:17071/C279/index.m3u8?token=123TREWQ456
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",TBN (Armenian)
@@ -8377,15 +8383,15 @@ https://phonealihd.qing.mgtv.com/nn_nn_x64/dWlwPTc2LjMyLjE1MC4yMyZ0ZXJtPTQmcWlkP
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",Hunan TV Hunan City
 https://phonealihd.qing.mgtv.com/nn_nn_x64/dWlwPTc2LjMyLjE1MC4yMyZ0ZXJtPTQmcWlkPSZjZG5leF9pZD1hbF9waG9uZTQmY2hzPSZkZWY9MSZzPWQ4NWY2ZDU4NGIyYzQyM2RlOTE4MGE1MTUyN2E4MTQwJnVpZD0mdXVpZD00Zjk3YzFkYjFkZDQyYzgzYWZlN2NhM2NmMTJhMzk2ZC00YzIwOTYxNyZ2PTImYXM9MCZlcz0xNzcwNjUwMDQ5/HNDSMPP360.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",QVC Japan
-https://cdn-live1.qvc.jp/iPhone/1501/1501.m3u8
+https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",Shop Channel (Japanese)
 https://stream3.shopch.jp/HLS/master.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",Khmer TV (Cambodia)
 https://livefta.malimarcdn.com/ftaedge00/khmertv2020.stream/playlist.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",Little Saigon TV (Vietnamese)
-https://customer-gllhkkbamkskdl1p.cloudflarestream.com/eyJhbGciOiJSUzI1NiIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIn0.eyJzdWIiOiIwNWQ4MmE2ZDE4ZTlmNWIxODE0YmNiMTZiNDk5Y2Y0OCIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIiwiZXhwIjoxNzcwNDQ2NzEyLCJhY2Nlc3NSdWxlcyI6W3sidHlwZSI6ImlwLmdlb2lwLmNvdW50cnkiLCJhY3Rpb24iOiJibG9jayIsImNvdW50cnkiOlsiUlUiLCJCWSJdfV19.aDd7aQZV6GYdfkQV968Ru2o3da0VjMgEdA7fBqclbWKT3cJIg7ajOIWcuSSZjHuNCETv4Fx2DVsWalhq8WnIs8paINvwNugm07Ilx9k07qDfG7IYYAHyPcKMnTxEkDs1ZL8-lefNg1xPCea9drO2EvAhJIwLxtTxhpL-9ACn8BpZ12Ljtzm385vs3azZ9V2983cT26O52ZdCP6lKLnPfNEmmP6oAPQwkklMqAZ6FgrTaXU-5kViA6oQIRq1Oj-PAzT8ByGiaubPtu_xOjlgiXqsNrQCPgLYy-DpBMp7O2auY7bx3CA4z39CZ5U9uUSz0dPEOm361IuNrYBlUapheYg/manifest/video.m3u8
+https://customer-gllhkkbamkskdl1p.cloudflarestream.com/eyJhbGciOiJSUzI1NiIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIn0.eyJzdWIiOiIyNGU0MzEzNGM4N2ZmYzgxMDAyZmVmZDkzNGQxNTg1ZCIsImtpZCI6ImI3YmIwODNmMDhkNmQ5NWExZjIzZWE3ZWRhOWY4NTZhIiwiZXhwIjoxNzk4NTgyNTQ3LCJhY2Nlc3NSdWxlcyI6W3sidHlwZSI6ImlwLmdlb2lwLmNvdW50cnkiLCJhY3Rpb24iOiJibG9jayIsImNvdW50cnkiOlsiUlUiLCJCWSJdfV19.lMeS5X8Rf4_EL9QmyJEq3_0ONDceGUS0w5vI5IJFhJCqZaUUCwTs5k6XNnhoQTR6fhwF5pW_JOWd37JRmphgCdXvAMRLFxULZY03AwFNkOlIFIwDww_SV4QX_ZcniSU0vRo7llcSzZvL9DvAasZC4zF1bXyxr_K9meAxiTO4RQmGn7B_ozvhjmQoA7zup17LetBx72UaQJO-I8CUXsB4KvA19b4nkT92w8LDmcVWUQ81kbv2PfGUu-Sz1qKaKXQOwYvf3oHIm2e3bVn81zOvIciOld58HJcsU7qNV9KmKHpTYSFCwAgA1LcU3uij5uImHqIEncSjD-31L5AXmeiOiQ/manifest/video.m3u8?CMCD=cid%3D%221798539347410%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%223f1dd415-debf-4bc8-8265-2d7bae432e14%22%2Csu
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",VietSky (Vietnamese)
-https://tgn.bozztv.com/gin-dvrfl05/vchannel/vchannel13/index.m3u8
+https://tgn.bozztv.com/gin-dvrfl05/vch_vchannel13/tracks-v1a1/mono.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",SBU-TV (Vietnamese)
 https://live.bodephatquoc.org/bdpq/kenh1/playlist.m3u8
 #EXTINF:0 tvg-logo="https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg" group-title="Ethnic & International",IBC-TV (Vietnamese)
